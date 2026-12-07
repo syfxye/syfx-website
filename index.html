@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SYFX | حلول رقمية بسيطة بنتائج حقيقية</title>
+<meta name="description" content="SYFX استوديو حلول رقمية: هوية بصرية، تصميم وتطوير مواقع وتطبيقات ويب، UI/UX، تسويق رقمي، واجهات تجارية 3D واستشارات تقنية — عن بُعد.">
+<meta name="theme-color" content="#0E2F4A">
+<meta property="og:title" content="SYFX | حلول رقمية بسيطة بنتائج حقيقية">
+<meta property="og:description" content="تصميم، تطوير، تسويق واستشارات رقمية للأعمال الناشئة والمتوسطة.">
+<meta property="og:image" content="assets/img/logo.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand" aria-label="SYFX الرئيسية">
+      <img src="assets/img/mark.svg" alt="" width="34" height="31"><span>SYFX</span>
+    </a>
+    <nav class="links" id="links">
+      <a href="#services">الخدمات</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#packages">الباقات</a>
+      <a href="#about">من نحن</a>
+      <a href="#faq">الأسئلة</a>
+      <a href="#contact" class="btn btn-sm">تواصل معنا</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <span class="badge"><b class="dot"></b><span data-k="hero.badge"></span></span>
+        <h1><span data-k="hero.title"></span><br><em data-k="hero.highlight"></em></h1>
+        <p class="lead" data-k="hero.subtitle"></p>
+        <div class="cta">
+          <a href="#contact" class="btn btn-lg" data-k="hero.cta_primary"></a>
+          <a href="#work" class="btn btn-ghost btn-lg" data-k="hero.cta_secondary"></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="card-float c1"><i data-lucide="palette"></i><span>هوية بصرية</span></div>
+        <div class="card-float c2"><i data-lucide="code-xml"></i><span>مواقع وتطبيقات ويب</span></div>
+        <div class="card-float c3"><i data-lucide="trending-up"></i><span>تسويق ونمو</span></div>
+        <img src="assets/img/mark.svg" alt="" class="big-mark">
+      </div>
+    </div>
+    <div class="wrap"><div class="stats" id="stats"></div></div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="head reveal"><span class="kicker">خدماتنا</span><h2>كل ما يحتاجه مشروعك رقمياً، في مكان واحد</h2><p>نقدّم حلولاً بسيطة وواضحة — تختار منها ما يناسبك، أو نبني لك الحزمة الكاملة.</p></div>
+      <div class="grid g3" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="sec alt" id="process">
+    <div class="wrap">
+      <div class="head reveal"><span class="kicker">طريقة العمل</span><h2>أربع خطوات واضحة من الفكرة إلى الإطلاق</h2></div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="head reveal"><span class="kicker">أعمالنا</span><h2>مشاريع نفخر بها</h2><p>نماذج من أعمالنا في التصميم والتطوير والتسويق.</p></div>
+      <div class="filters" id="filters"></div>
+      <div class="grid g3" id="workGrid"></div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="sec alt" id="packages">
+    <div class="wrap">
+      <div class="head reveal"><span class="kicker">الباقات ونماذج التعاقد</span><h2>ابدأ بما يناسب مرحلتك</h2><p>مشروع بسعر ثابت، أو اشتراك شهري، أو استشارة بالساعة — بعرض مكتوب وواضح.</p></div>
+      <div class="grid g3" id="packagesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="about-photo reveal">
+        <img id="aboutPhoto" alt="" loading="lazy">
+        <div class="photo-tag"><img src="assets/img/mark.svg" alt="" width="26"><div><b data-k="about.name"></b><small>مؤسس SYFX</small></div></div>
+      </div>
+      <div class="about-txt reveal">
+        <span class="kicker">من نحن</span>
+        <h2>خبرة شخصية… بعقلية شركة</h2>
+        <p class="role" data-k="about.role"></p>
+        <p data-k="about.bio"></p>
+        <div class="chips" id="skills"></div>
+        <h3 class="tl-h">المسيرة المهنية</h3>
+        <ul class="timeline" id="timeline"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (hidden when empty) -->
+  <section class="sec alt" id="testimonials" hidden>
+    <div class="wrap">
+      <div class="head reveal"><span class="kicker">آراء العملاء</span><h2>ماذا يقول من عمل معنا</h2></div>
+      <div class="grid g3" id="testiGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap narrow">
+      <div class="head reveal"><span class="kicker">أسئلة شائعة</span><h2>إجابات سريعة</h2></div>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec contact-sec" id="contact">
+    <div class="wrap contact">
+      <div class="contact-info">
+        <span class="kicker light">تواصل معنا</span>
+        <h2>لنحوّل فكرتك إلى مشروع</h2>
+        <p>أخبرنا عن مشروعك وسنعود إليك بعرض واضح خلال 24 ساعة. الجلسة الاستشارية الأولى مجانية.</p>
+        <ul class="cinfo">
+          <li><i data-lucide="message-circle"></i><a id="cWhats" target="_blank" rel="noopener">واتساب</a></li>
+          <li><i data-lucide="phone"></i><a id="cPhone" dir="ltr"></a></li>
+          <li><i data-lucide="mail"></i><a id="cEmail"></a></li>
+          <li><i data-lucide="map-pin"></i><span data-k="contact.location"></span></li>
+          <li><i data-lucide="clock"></i><span data-k="contact.hours"></span></li>
+        </ul>
+        <div class="social" id="social"></div>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <div class="row2">
+          <label>الاسم<input name="name" required maxlength="80" autocomplete="name"></label>
+          <label>البريد أو الجوال<input name="contact" required maxlength="120"></label>
+        </div>
+        <label>الخدمة المطلوبة<select name="service" id="serviceSelect"><option value="">اختر الخدمة</option></select></label>
+        <label>الميزانية التقريبية<select name="budget"><option value="">غير محددة</option><option>أقل من 1,000 ريال</option><option>1,000 – 5,000 ريال</option><option>5,000 – 15,000 ريال</option><option>أكثر من 15,000 ريال</option><option>عقد شهري / استشاري</option></select></label>
+        <label>تفاصيل المشروع<textarea name="message" rows="4" required maxlength="2000"></textarea></label>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-lg btn-block" type="submit">أرسل الطلب</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand"><img src="assets/img/mark.svg" alt="" width="30"><span>SYFX</span></div>
+    <p data-k="site.tagline"></p>
+    <p class="copy">© <span id="year"></span> SYFX. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.4-.5.3-.5v-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.7 17.7L0 24l6.4-1.7A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.5z"/></svg></a>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

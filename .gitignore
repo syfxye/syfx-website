@@ -1,0 +1,8 @@
+# Runtime data created on the server — never commit
+private/*
+!private/.htaccess
+uploads/*
+!uploads/.htaccess
+*.tmp
+.DS_Store
+Thumbs.db
