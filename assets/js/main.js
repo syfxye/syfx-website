@@ -80,6 +80,7 @@
     const c = d.contact || {};
     const wa = `https://wa.me/${(c.whatsapp || '').replace(/\D/g, '')}?text=${encodeURIComponent('مرحباً SYFX، أرغب في الاستفسار عن خدماتكم')}`;
     $('#cWhats').href = wa; $('#waFloat').href = wa;
+    waNumber = (c.whatsapp || '').replace(/\D/g, '');
     $('#cWhats').textContent = 'محادثة واتساب مباشرة';
     $('#cPhone').href = 'tel:' + (c.phone || ''); $('#cPhone').textContent = c.phone || '';
     $('#cEmail').href = 'mailto:' + (c.email || ''); $('#cEmail').textContent = c.email || '';
@@ -96,7 +97,8 @@
   }
   observe();
 
-  // contact form
+  // contact form (falls back to WhatsApp when PHP is not available, e.g. GitHub Pages)
+  let waNumber = '';
   const form = $('#contactForm'), msg = $('#formMsg');
   form.addEventListener('submit', async e => {
     e.preventDefault();
@@ -109,7 +111,11 @@
       if (!j.ok) throw new Error(j.error || 'fail');
       msg.className = 'form-msg ok'; msg.textContent = 'تم استلام طلبك بنجاح، سنتواصل معك قريباً ✓'; form.reset();
     } catch (err) {
-      msg.className = 'form-msg err'; msg.textContent = 'تعذّر الإرسال الآن، يمكنك التواصل مباشرة عبر واتساب.';
+      if (waNumber) {
+        const t = `مرحباً SYFX 👋\nالاسم: ${fd.get('name')}\nالتواصل: ${fd.get('contact')}\nالخدمة: ${fd.get('service') || '-'}\nالميزانية: ${fd.get('budget') || '-'}\n\n${fd.get('message')}`;
+        window.open(`https://wa.me/${waNumber}?text=${encodeURIComponent(t)}`, '_blank', 'noopener');
+        msg.className = 'form-msg ok'; msg.textContent = 'تم تجهيز طلبك في واتساب — اضغط إرسال هناك ✓';
+      } else { msg.className = 'form-msg err'; msg.textContent = 'تعذّر الإرسال الآن، يرجى التواصل عبر البريد.'; }
     } finally { btn.disabled = false; }
   });
 })();
